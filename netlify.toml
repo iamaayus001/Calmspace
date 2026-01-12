@@ -1,0 +1,21 @@
+# Netlify configuration file
+
+[build]
+  # Run build script to generate config.js with environment variables
+  command = "npm run build"
+  publish = "."
+
+[[redirects]]
+  # Redirect root to login page
+  from = "/"
+  to = "/src/login.html"
+  status = 200
+
+[[headers]]
+  # Security headers
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"

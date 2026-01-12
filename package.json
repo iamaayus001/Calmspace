@@ -1,0 +1,12 @@
+{
+  "name": "calmspace",
+  "version": "1.0.0",
+  "description": "Mental wellness platform with meditation, sleep, and mindfulness resources",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node build.js && echo 'Open index.html in your browser'"
+  },
+  "keywords": ["mental-health", "meditation", "wellness", "mindfulness"],
+  "author": "",
+  "license": "MIT"
+}
