@@ -2,7 +2,7 @@
 
 A mental wellness platform providing meditation guidance, sleep resources, mindfulness content, and mental health support services.
 
-🌐 **Live Demo:** [https://velvety-youtiao-665716.netlify.app/](https://velvety-youtiao-665716.netlify.app/)
+🌐 **Live Demo:** [https://calmspace-wellness.netlify.app/](https://calmspace-wellness.netlify.app/)
 
 ## Features
 
