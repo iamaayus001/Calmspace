@@ -6,7 +6,12 @@
     "build": "node build.js",
     "start": "node build.js && echo 'Open index.html in your browser'"
   },
-  "keywords": ["mental-health", "meditation", "wellness", "mindfulness"],
+  "keywords": [
+    "mental-health",
+    "meditation",
+    "wellness",
+    "mindfulness"
+  ],
   "author": "",
   "license": "MIT"
 }
